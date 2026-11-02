@@ -30,7 +30,11 @@ into `assets/cv/` when requested, and walk the sections below to sync the site.
 
 ## Page structure
 
-`Hero → News → About → Selected Work → Publications → Talks, Awards & Teaching → Open Source → Beyond Research → CV & Contact`
+`Hero → News → Selected Work → Publications → Talks, Awards & Teaching → Open Source → Background → Beyond Research → Contact`
+
+The hero is the "about me". **Background** holds only the Tsinghua undergraduate story, so
+it sits near the end as the bridge into the personal sections rather than between News and
+Selected Work.
 
 Keep formal citations in Publications. Brief achievement highlights may repeat near the
 top of the page, with the supporting methods, findings, and individual roles in Selected Work.
@@ -40,7 +44,7 @@ top of the page, with the supporting methods, findings, and individual roles in 
   not a display figure, so it has no caption and links to the full-size PNG. The section
   deliberately carries no author lists.
 - **Publications** carries the formal citations — authors, venue, year, links — once. The
-  three `<ol class="pubs">` blocks run journal articles → preprints and manuscripts →
+  three `<ol class="pubs">` blocks run journal articles → preprints →
   conference proceedings, so current work sits above the 2022 undergraduate papers. They
   continue one shared counter with hard offsets (`style="counter-reset: pub N"`), so adding
   an item to an earlier block means bumping N in every later block. Author lists follow the
@@ -55,9 +59,12 @@ top of the page, with the supporting methods, findings, and individual roles in 
   paragraph (see career-ops). A project that is built but not yet public keeps a card with a
   `Release in preparation` chip, a plain (unlinked) `<h3>`, and no `.linkrow`; swap in the
   repo slug and the link when it goes public. The SHARP agent workflow is the current one.
-- **Advisors** are named in two places and linked in both: the hero fact row and the first
-  About paragraph. Thomas Yeo → the Yeo lab page; Tom Nichols → his Google Scholar profile.
-  The Tsinghua advisors (Jianming Hu, Yi Zhang) are named in About only, unlinked.
+- **Advisors** are named once, in the hero fact row, with their institutions in brackets.
+  Thomas Yeo → the Yeo lab page; Tom Nichols → his Google Scholar profile. Background carries
+  only the Tsinghua story, so it does not repeat the hero. The Tsinghua advisors
+  (Jianming Hu, Yi Zhang) are named in Background only, unlinked.
+- **Research summary** lives once, in the hero pitch. Background and Selected Work do not
+  restate it.
 - **Talks, Awards & Teaching** groups by *title*, not by appearance: when one talk or poster
   went to several venues, list the title once and put the venues in a nested `<ul class="venues">`
   rather than repeating the title per venue.
@@ -73,8 +80,13 @@ Work** if you have a figure and something to say about it beyond the citation.
   opens in a new tab and the browser's own viewer handles saving.
 - **Job-search line** — the hero fact row has a `Next` entry saying I expect to complete my PhD
   in 2027 and am seeking industry roles or postdoctoral positions in AI and neuroscience,
-  particularly AI for science and computational neuroscience, with a mailto link;
-  delete that one `<li>` when the search is over.
+  particularly AI for science and computational neuroscience, anywhere in the world (with a
+  light-hearted line about visa sponsorship), plus a mailto link; delete that one `<li>`
+  when the search is over.
+- **Footer** — copyright, Whackamon, and Back to top only. The contact links live in the
+  hero and the Contact section, so the footer does not repeat them.
+- **Tone** — Beyond Research and Contact stay personal and light; they do not need to
+  tie back to research.
 - **Names** — the hero shows the English name in `<h1>` and the Chinese name below it in
   `<p class="name-zh" lang="zh-Hans">`; the same pair is mirrored in the JSON-LD block as
   `name` / `alternateName`.
@@ -121,9 +133,10 @@ deployed site than `file://` does.
 - [ ] Add the *Nature Methods* **Research Briefing** DOI once it is published, and link the
       title (two places: Publications item 2, and the Aug 2026 News line). Until then the
       Briefing's own text is under embargo — keep the site to title plus status only.
-- [ ] Add a link for the brain-foundation-models manuscript when the preprint goes up
-      (two places: Selected Work entry 3, and Publications item 7). It is deliberately kept
-      on the site but no longer listed in the CVs.
+- [ ] When the brain-foundation-models preprint goes up, link it from Selected Work entry 3
+      and add its citation (Ling, Z., Dong, Z., Zeng, T., … Yeo, B. T. T.) back to the
+      Publications preprints block, bumping the conference block's counter-reset to 7. It is
+      removed from Publications for now and is not listed in the CVs; Selected Work keeps it.
 - [ ] Selected Work entry 2 is back to the split-half schematic as its thumbnail. The
       prevalence panels (69% / 59% dot matrices) are the stronger *finding*, but they are
       near-square and illegible at thumbnail size, where only the silhouette registers —
@@ -146,7 +159,7 @@ deployed site than `file://` does.
       entry rather than an edit to the shared title.
 - [ ] Add the itch.io URL to the Whackamon card if you want a second play link — the CV
       mentions the release but the site currently links `whackamon.com` only.
-- [ ] Add homepage links for the Tsinghua advisors (Jianming Hu, Yi Zhang) in About once
+- [ ] Add homepage links for the Tsinghua advisors (Jianming Hu, Yi Zhang) in Background once
       the right pages are confirmed.
 - [ ] career-ops moved from `santifer/career-ops` to `career-ops-hq/career-ops`; the star
       count chip on its card ("70k+") was correct on 2026-09-08 and will need bumping
