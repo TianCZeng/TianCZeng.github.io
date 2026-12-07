@@ -30,7 +30,7 @@ into `assets/cv/` when requested, and walk the sections below to sync the site.
 
 ## Page structure
 
-`Hero → News → Selected Work → Publications → Talks, Awards & Teaching → Open Source → Background → Beyond Research → Contact`
+`Hero → News → Selected Work → Publications → Talks, Awards, Teaching & Service → Open Source → Background → Beyond Research → Contact`
 
 The hero is the "about me". **Background** holds only the Tsinghua undergraduate story, so
 it sits near the end as the bridge into the personal sections rather than between News and
@@ -65,7 +65,7 @@ top of the page, with the supporting methods, findings, and individual roles in 
   (Jianming Hu, Yi Zhang) are named in Background only, unlinked.
 - **Research summary** lives once, in the hero pitch. Background and Selected Work do not
   restate it.
-- **Talks, Awards & Teaching** groups by *title*, not by appearance: when one talk or poster
+- **Talks, Awards, Teaching & Service** groups by *title*, not by appearance: when one talk or poster
   went to several venues, list the title once and put the venues in a nested `<ul class="venues">`
   rather than repeating the title per venue.
 
@@ -78,11 +78,13 @@ Work** if you have a figure and something to say about it beyond the citation.
   so keep filenames exactly as they are. See `assets/images/README.md`.
 - **CV** — overwrite the PDF in `assets/cv/` (English only). The links use `target="_blank"`, so the PDF
   opens in a new tab and the browser's own viewer handles saving.
+- **Internship line** — the hero fact row has an `Internship` entry: joining Sea AI Lab as an
+  intern from Feb 2027 to around Jul 2027. Switch it to present tense once it starts, and
+  move it to `Previously` (or drop it) once it ends.
 - **Job-search line** — the hero fact row has a `Next` entry saying I expect to complete my PhD
-  in 2027 and am seeking industry roles or postdoctoral positions in AI and neuroscience,
-  particularly AI for science and computational neuroscience, anywhere in the world (with a
-  light-hearted line about visa sponsorship), plus a mailto link; delete that one `<li>`
-  when the search is over.
+  in 2027 and am seeking full-time industry roles or postdoctoral positions in AI and/or
+  neuroscience after graduation, anywhere in the world (with a light-hearted line about visa
+  sponsorship), plus a mailto link; delete that one `<li>` when the search is over.
 - **Footer** — copyright, Whackamon, and Back to top only. The contact links live in the
   hero and the Contact section, so the footer does not repeat them.
 - **Tone** — Beyond Research and Contact stay personal and light; they do not need to
@@ -128,11 +130,9 @@ deployed site than `file://` does.
 ## Still to do
 
 - [ ] Confirm the official English wording of the National Level II Athlete designation.
-- [ ] Swap the *Nature Methods* link from the bioRxiv preprint to the journal DOI once it
-      is issued (two places: Selected Work entry 1, and Publications item 1).
-- [ ] Add the *Nature Methods* **Research Briefing** DOI once it is published, and link the
-      title (two places: Publications item 2, and the Aug 2026 News line). Until then the
-      Briefing's own text is under embargo — keep the site to title plus status only.
+- [ ] Add volume and page numbers to the *Nature Methods* article and Research Briefing
+      (Publications items 1–2) once they are assigned to an issue. Both went online on
+      2026-12-07 and are linked by DOI only.
 - [ ] When the brain-foundation-models preprint goes up, link it from Selected Work entry 3
       and add its citation (Ling, Z., Dong, Z., Zeng, T., … Yeo, B. T. T.) back to the
       Publications preprints block, bumping the conference block's counter-reset to 7. It is
@@ -143,11 +143,9 @@ deployed site than `file://` does.
       and their numbers are already bolded in the adjacent text. They are kept at
       `docs/originals/SHARP_prevalence.png` and would work well as a display figure shown
       at full width, just not as a label in the left column.
-- [ ] Both the CV and the site now say only "bioRxiv preprint / under review" for the SHARP
-      manuscript. Name the journal once it is accepted, not before.
-- [ ] Add the *Alzheimer's & Dementia* DOI once the paper is published, and link the title
-      (Publications item 3). It was accepted with no preprint and no DOI, so the entry is
-      currently title plus status only.
+- [ ] The CV (Dec 2026) now says "Under review at Cell" for the SHARP manuscript; the site
+      still says only "bioRxiv preprint", following the earlier rule of naming the journal
+      only once it is accepted. Decide whether the site should match the CV.
 - [ ] Add a PyPI link to the sharp-cv card once a release is verified. The site currently
       directs readers to the repository for installation instructions.
 - [ ] Give the SHARP agent workflow card its repo slug and GitHub link when it goes public,
